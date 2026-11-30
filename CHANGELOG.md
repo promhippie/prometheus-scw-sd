@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.27.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.26.0...v2.27.0) (2026-11-30)
+
+### Features
+
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.41.0 ([#599](https://github.com/promhippie/prometheus-scw-sd/issues/599)) ([1e0f9de](https://github.com/promhippie/prometheus-scw-sd/commit/1e0f9de6459c099214f932e383ed9947393ac906))
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([5dbab53](https://github.com/promhippie/prometheus-scw-sd/commit/5dbab53ed9393208260cb6a7ff247a8817dda8f7))
+* **patch:** update module github.com/scaleway/scaleway-sdk-go to v1.40.1 ([#593](https://github.com/promhippie/prometheus-scw-sd/issues/593)) ([c94e60e](https://github.com/promhippie/prometheus-scw-sd/commit/c94e60e403cad3828994536be9a3ebad3cbe08e4))
+
 ## [2.26.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.25.0...v2.26.0) (2026-11-23)
 
 ### Features
