@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.28.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.27.0...v2.28.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([#603](https://github.com/promhippie/prometheus-scw-sd/issues/603)) ([4e99356](https://github.com/promhippie/prometheus-scw-sd/commit/4e99356f7dbc59580dd85e920f5ca6fa1693b04d))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#604](https://github.com/promhippie/prometheus-scw-sd/issues/604)) ([5a9de5b](https://github.com/promhippie/prometheus-scw-sd/commit/5a9de5bb17dbd38df0e2d622ec916bca68c012e9))
+
 ## [2.27.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.26.0...v2.27.0) (2026-11-30)
 
 ### Features
