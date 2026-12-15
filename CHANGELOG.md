@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.29.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.28.0...v2.29.0) (2026-12-15)
+
+### Features
+
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.42.0 ([#612](https://github.com/promhippie/prometheus-scw-sd/issues/612)) ([9ca361c](https://github.com/promhippie/prometheus-scw-sd/commit/9ca361c5a95e7ca4ef10df79703f61c103fe4037))
+* **minor:** update module github.com/scaleway/scaleway-sdk-go to v1.43.0 ([#626](https://github.com/promhippie/prometheus-scw-sd/issues/626)) ([644c140](https://github.com/promhippie/prometheus-scw-sd/commit/644c140454ce1da35aac0f24a1624167da151eb0))
+* **minor:** update module github.com/urfave/cli/v3 to v3.15.0 ([#621](https://github.com/promhippie/prometheus-scw-sd/issues/621)) ([bb30e22](https://github.com/promhippie/prometheus-scw-sd/commit/bb30e22426e000500b9a4722f20fb1584e0fe328))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#619](https://github.com/promhippie/prometheus-scw-sd/issues/619)) ([a9a006c](https://github.com/promhippie/prometheus-scw-sd/commit/a9a006c23aa72b18fbb547defa579fd5082489ad))
+* **patch:** update golang docker tag to v1.27.5 ([#613](https://github.com/promhippie/prometheus-scw-sd/issues/613)) ([a7ce335](https://github.com/promhippie/prometheus-scw-sd/commit/a7ce3353a77be606dd6340cf83a9c6c50e3d1cd7))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.1 ([#623](https://github.com/promhippie/prometheus-scw-sd/issues/623)) ([95c6319](https://github.com/promhippie/prometheus-scw-sd/commit/95c6319691107e77dda7b4b47eca2d5b179cd5eb))
+* **patch:** update module github.com/urfave/cli/v3 to v3.15.2 ([#624](https://github.com/promhippie/prometheus-scw-sd/issues/624)) ([5cacd7b](https://github.com/promhippie/prometheus-scw-sd/commit/5cacd7b98d376ecc9bc9a176d62d272fd8651543))
+
 ## [2.28.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.27.0...v2.28.0) (2026-12-07)
 
 ### Features
