@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.31.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.30.0...v2.31.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/prometheus/common to v0.75.0 ([#643](https://github.com/promhippie/prometheus-scw-sd/issues/643)) ([729cac1](https://github.com/promhippie/prometheus-scw-sd/commit/729cac17a8d4aa27c3cded6b8732aa174022fd89))
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#646](https://github.com/promhippie/prometheus-scw-sd/issues/646)) ([d831190](https://github.com/promhippie/prometheus-scw-sd/commit/d831190f45774363712266801dbb7fb33964e07e))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#638](https://github.com/promhippie/prometheus-scw-sd/issues/638)) ([6523a72](https://github.com/promhippie/prometheus-scw-sd/commit/6523a7233365353d7dffcf6e12e44197def9080b))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#641](https://github.com/promhippie/prometheus-scw-sd/issues/641)) ([206e8db](https://github.com/promhippie/prometheus-scw-sd/commit/206e8db2be9d3f5fc8fa5c80826ae982dc0b6799))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#645](https://github.com/promhippie/prometheus-scw-sd/issues/645)) ([4f739f9](https://github.com/promhippie/prometheus-scw-sd/commit/4f739f9f4bb24e3b718e26b6914dbf0cc57caa3d))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#648](https://github.com/promhippie/prometheus-scw-sd/issues/648)) ([90b8a69](https://github.com/promhippie/prometheus-scw-sd/commit/90b8a69524e2b4767b28a8d9c77243c133e1bd54))
+
 ## [2.30.0](https://github.com/promhippie/prometheus-scw-sd/compare/v2.29.0...v2.30.0) (2026-12-21)
 
 ### Features
